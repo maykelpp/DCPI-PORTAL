@@ -27,6 +27,10 @@
 <p>Analiza enlaces de plataformas compatibles desde una sola interfaz. El motor selecciona automáticamente la tecnología disponible.</p>
 <div class="engine-pills"><span>YT-DLP ENGINE</span><span>+</span><span>TIKWM API</span><span class="beta-tag">V2 BETA</span></div>
 </section>
+<section class="dl-patch-note" aria-label="Aviso del próximo parche">
+<div class="dl-patch-copy"><span class="dl-patch-kicker">DCPI / ACTUALIZACIÓN EN PREPARACIÓN</span><strong>Se viene el próximo parche</strong><p>Estamos preparando mejoras de interfaz y nuevas funciones. Este aviso no implica que la actualización ya esté publicada.</p></div>
+<button id="soundToggle" class="dl-sound-toggle" type="button" aria-pressed="false">Activar aviso sonoro</button>
+</section>
 <section class="dl-workspace">
 <div class="dl-panel">
 <div class="dl-panel-head"><div><span class="status-dot"></span> ANALIZADOR MULTIMEDIA</div><span class="dl-version">DCPI / 2.0.0</span></div>
@@ -54,7 +58,7 @@
 </div>
 </div>
 </div>
-<section class="dl-history"><div class="dl-section-head"><div><span class="status-dot"></span> HISTORIAL DE DESCARGAS</div><button id="clearHistory" type="button">Borrar historial</button></div><div id="historyList"><p class="dl-empty">Todavía no hay descargas guardadas en este dispositivo.</p></div></section>
+<section class="dl-history"><div class="dl-section-head"><div><span class="status-dot"></span> HISTORIAL DE DESCARGAS</div><div class="dl-history-actions"><button id="exportHistory" type="button">Exportar CSV</button><button id="clearHistory" type="button">Borrar historial</button></div></div><div id="historyList"><p class="dl-empty">Todavía no hay descargas guardadas en este dispositivo.</p></div></section>
 <div class="dl-capabilities">
 <div><span>01</span><strong>Detección automática</strong><p>Reconoce TikTok y deriva los demás enlaces al motor yt-dlp.</p></div>
 <div><span>02</span><strong>Vista previa</strong><p>Consulta título, creador, duración y datos disponibles.</p></div>
@@ -63,6 +67,10 @@
 <p class="dl-legal">Utiliza el servicio únicamente con contenido propio o para el que tengas autorización. No se descargan publicaciones privadas ni se eluden DRM, restricciones de acceso o contenido de pago. TikWM es un proveedor externo y sus enlaces pueden caducar.</p>
 </section>
 </main>
+<div class="dl-float-actions" aria-label="Acciones rápidas">
+<button id="clearInput" type="button" aria-label="Limpiar enlace" title="Limpiar enlace">⌫</button>
+<button id="scrollTop" type="button" aria-label="Volver arriba" title="Volver arriba">↑</button>
+</div>
 <footer class="dl-footer"><a class="brand" href="index.html"><span class="brand-mark">D<span>C</span></span><span class="brand-name">DCPI<small>PORTAL / 2017</small></span></a><span>DCPI DOWNLOADER V2 BETA · 2026</span></footer>
 <script src="portal-v3.js"></script>
 <script src="downloader-v2.js"></script>
