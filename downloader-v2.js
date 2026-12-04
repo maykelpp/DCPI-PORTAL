@@ -12,8 +12,8 @@ function exportHistoryCSV(){
  if(!rows.length){status("No hay historial para exportar.","error");return;}
  const quote=v=>'"'+String(v??"").replace(/"/g,'""')+'"';
  const columns=["title","platform","format","date","file","url"];
- const csv=[columns.join(","),...rows.map(row=>columns.map(key=>quote(row[key])).join(","))].join("\\r\\n");
- const blob=new Blob(["\\uFEFF",csv],{type:"text/csv;charset=utf-8"});
+ const csv=[columns.join(","),...rows.map(row=>columns.map(key=>quote(row[key])).join(","))].join("\r\n");
+ const blob=new Blob(["\uFEFF",csv],{type:"text/csv;charset=utf-8"});
  const url=URL.createObjectURL(blob),a=document.createElement("a");
  a.href=url;a.download="dcpi-historial.csv";document.body.append(a);a.click();a.remove();
  setTimeout(()=>URL.revokeObjectURL(url),1000);
