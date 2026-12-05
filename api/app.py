@@ -105,6 +105,7 @@ def base_options():
 
 
 @app.get("/api/health")
+@limiter.exempt
 def health():
     return jsonify({"ok": True, "service": "DCPI Universal Downloader API", "version": "2.0.0"})
 
